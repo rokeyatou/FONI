@@ -1,0 +1,178 @@
+{
+  "products": [
+    {
+      "id": "jisoforaa",
+      "name": "Jisoforaa",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Chocolate Brown",
+        "Cream",
+        "Olive Green",
+        "Beige"
+      ]
+    },
+    {
+      "id": "foni-signature",
+      "name": "FONI Signature Logo Tee",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream",
+        "Beige",
+        "Olive Green",
+        "Chocolate Brown",
+        "Burgundy",
+        "Black"
+      ]
+    },
+    {
+      "id": "sita-juwo",
+      "name": "Sita Juwo",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream"
+      ]
+    },
+    {
+      "id": "faro-kono",
+      "name": "Faro Kono",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Burgundy",
+        "Chocolate Brown"
+      ]
+    },
+    {
+      "id": "enaa",
+      "name": "ENaa",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Chocolate",
+        "Green",
+        "Cream",
+        "Burgundy"
+      ]
+    },
+    {
+      "id": "ning-bara",
+      "name": "Ning Bara",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream",
+        "Black",
+        "Burgundy",
+        "Olive",
+        "Chocolate",
+        "Sand",
+        "White",
+        "Green"
+      ]
+    },
+    {
+      "id": "tendato",
+      "name": "Tendato",
+      "kind": "shirt",
+      "price": 2200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "colors": [
+        "Cream",
+        "Black",
+        "White",
+        "Chocolate",
+        "Green",
+        "Burgundy"
+      ]
+    },
+    {
+      "id": "foni-caps",
+      "name": "FONI Cap Collection",
+      "kind": "cap",
+      "price": 1000,
+      "sizes": [
+        "Adjustable"
+      ],
+      "colors": [
+        "Black",
+        "Chocolate Brown",
+        "Olive Green",
+        "Cream",
+        "Beige",
+        "Burgundy"
+      ]
+    }
+  ],
+  "qualities": [
+    "No preference",
+    "Standard",
+    "Premium",
+    "Heavyweight"
+  ],
+  "payments": [
+    "Wave Gambia",
+    "APS",
+    "Credit/debit card",
+    "Discuss with FONI"
+  ]
+}

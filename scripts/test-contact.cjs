@@ -1,0 +1,25 @@
+// Test the contact form's destination and message without sending an email or WhatsApp message.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.join(__dirname,'../public');
+const html=fs.readFileSync(path.join(root,'contact.html'),'utf8');
+const email='paamatsanyang@gmail.com';
+assert.ok(html.includes('href="mailto:'+email+'"'));
+assert.ok(html.includes('data-email-recipient="'+email+'"'));
+assert.ok(html.includes('value="email">Send via email'));
+const fields=new Map([['name','Test customer'],['email','test@example.com'],['topic','Order and delivery'],['message','Do you have caps? & more']]);
+let submit,opened;
+const form={dataset:{whatsappForm:'contact',emailRecipient:email},reportValidity:()=>true,addEventListener:(_,fn)=>{submit=fn}};
+const window={location:{href:''},open:url=>{opened=url}};
+vm.runInNewContext(fs.readFileSync(path.join(root,'site.js'),'utf8'),{localStorage:{getItem:()=>null},document:{documentElement:{dataset:{}},getElementById:()=>null,querySelectorAll:()=>[form]},window,FormData:class{get(key){return fields.get(key)}}});
+submit({preventDefault(){},submitter:{value:'email'}});
+const mail=new URL(window.location.href);
+assert.equal(mail.protocol,'mailto:');
+assert.equal(mail.pathname,email);
+assert.equal(mail.searchParams.get('subject'),'FONI enquiry: Order and delivery');
+assert.ok(mail.searchParams.get('body').includes('Do you have caps? & more'));
+assert.ok(mail.searchParams.get('body').includes('Email: test@example.com'));
+assert.equal(opened,undefined);
+submit({preventDefault(){},submitter:{value:'whatsapp'}});
+assert.equal(new URL(opened).hostname,'wa.me');
+assert.ok(new URL(opened).searchParams.get('text').includes('Do you have caps? & more'));
+console.log('PASS: clickable email address, populated email draft, and unchanged WhatsApp contact.');
