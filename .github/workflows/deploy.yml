@@ -1,0 +1,37 @@
+name: FONI Build Check
+
+on:
+  push:
+    branches: [astro-migration]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm install --no-package-lock --no-audit --no-fund
+
+      - name: Build the full website and backend
+        run: npm run build
+
+      - name: Test order and admin functionality
+        run: node scripts/test-orders.cjs
+
+      - name: Test store functionality
+        run: node scripts/test-store.cjs
+
+      - name: Test contact functionality
+        run: node scripts/test-contact.cjs

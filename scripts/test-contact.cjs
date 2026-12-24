@@ -1,7 +1,7 @@
 // Test the contact form's destination and message without sending an email or WhatsApp message.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.join(__dirname,'../public');
-const html=fs.readFileSync(path.join(root,'contact.html'),'utf8');
+const html=fs.readFileSync(path.join(__dirname,'../src/pages/contact.html'),'utf8');
 const email='paamatsanyang@gmail.com';
 assert.ok(html.includes('href="mailto:'+email+'"'));
 assert.ok(html.includes('data-email-recipient="'+email+'"'));

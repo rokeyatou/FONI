@@ -146,6 +146,6 @@ assert.ok(refundHtml.includes(refundPolicy)&&refundHtml.includes(refundRights)&&
 assert.ok(source.indexOf('${refundNotice()}')<source.indexOf('id="save-order"'));
 assert.ok(source.includes(`'+refundNotice()+'<button class="primary" id="receipt-whatsapp"`));
 assert.ok(emailSummary.includes(refundPolicy)&&emailSummary.includes(refundRights));
-const contactPolicy=fs.readFileSync(path.join(__dirname,'../public/contact.html'),'utf8');
+const contactPolicy=fs.readFileSync(path.join(__dirname,'../src/pages/contact.html'),'utf8');
 assert.ok(contactPolicy.includes('id="refund-policy" open')&&contactPolicy.includes(refundPolicy)&&contactPolicy.includes(refundRights));
 console.log('PASS: consistent refund policy on customer-care page, checkout before order button, receipt, and both message summaries.');

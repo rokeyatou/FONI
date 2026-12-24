@@ -2,7 +2,7 @@ import { backupRoutes } from "./backup";
 import { orderRoutes } from "./orders";
 import { adminPage, passwordRoutes } from "./admin-auth";
 import adminHTML from "./admin.html?raw";
-import homeHTML from "../public/index.html?raw";
+import homeHTML from "../src/legacy/index.html?raw";
 import handler from "vinext/server/fetch-handler";
 import { runWithConnectorBinding } from "../lib/connector-context";
 import type { ConnectorBinding } from "../lib/connector-contract.mjs";
