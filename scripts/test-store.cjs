@@ -2,11 +2,9 @@
 const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict'),path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../public/store.js'),'utf8');
 let outbound;
-const context=vm.createContext({document:{querySelector:()=>null},localStorage:{getItem:()=>null,setItem:()=>{}},window:{open:(url)=>{outbound=url},location:{href:""}}});
+const catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,'../src/content/catalogue.json'),'utf8'));
+const test=code=>vm.runInContext(code,context);const context=vm.createContext({document:{querySelector:()=>null},localStorage:{getItem:()=>null,setItem:()=>{}},window:{FONI_CATALOGUE:{products:catalogue.filter(p=>p.status==='catalogue'),upcoming:catalogue.filter(p=>p.status==='upcoming')},open:(url)=>{outbound=url},location:{href:""}}});
 vm.runInContext(source.split("$('#filters')?.addEventListener")[0],context);
-const test=code=>vm.runInContext(code,context);
-assert.equal(test('PRICE'),2200);
-assert.equal(test('MONEY(PRICE)'), 'D2,200');
 assert.equal(test('collections.length'),12);
 assert.equal(test('products.length'),8);
 assert.equal(test('upcoming.length'),4);

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "jisoforaa",
+    "name": "Jisoforaa",
+    "meaning": "Unity",
+    "category": "people",
+    "tag": "First collection",
+    "description": "Jisoforaa celebrates unity and peace. The interlocked hands represent the bond between people, communities and generations — a reminder that we are stronger together.",
+    "card": "jisoforaa-v2-chocolate",
+    "approvedColors": true,
+    "colors": [
+      {
+        "name": "Chocolate Brown",
+        "hex": "#513329",
+        "image": "jisoforaa-v2-chocolate"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f5ebd7",
+        "image": "jisoforaa-v2-cream"
+      },
+      {
+        "name": "Olive Green",
+        "hex": "#404529",
+        "image": "jisoforaa-v2-olive"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d8c1a0",
+        "image": "jisoforaa-v2-beige"
+      }
+    ],
+    "status": "catalogue",
+    "order": 0
+  },
+  {
+    "id": "foni-signature",
+    "name": "FONI Signature Logo Tee",
+    "meaning": "Land of Hope · Launch edition",
+    "category": "signature",
+    "tag": "Signature launch tee",
+    "description": "The main FONI logo shirt for our launch. The bold FONI wordmark and “land of hope” message celebrate the place that shaped our identity. An oversized tee with a contrasting ribbed neckline and sleeve trim, available in six original colourways.",
+    "card": "foni-signature-cream",
+    "approvedColors": true,
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#f5ebd7",
+        "image": "foni-signature-cream"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d8c1a0",
+        "image": "foni-signature-beige"
+      },
+      {
+        "name": "Olive Green",
+        "hex": "#59643c",
+        "image": "foni-signature-olive"
+      },
+      {
+        "name": "Chocolate Brown",
+        "hex": "#513329",
+        "image": "foni-signature-chocolate"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#7c2438",
+        "image": "foni-signature-burgundy"
+      },
+      {
+        "name": "Black",
+        "hex": "#161616",
+        "image": "foni-signature-black"
+      }
+    ],
+    "status": "catalogue",
+    "order": 1
+  },
+  {
+    "id": "sita-juwo",
+    "name": "Sita Juwo",
+    "meaning": "Resilience",
+    "category": "nature",
+    "description": "Inspired by the baobab, a symbol of endurance and belonging. Its deep roots remind us to stand strong through every season and never forget where we come from.",
+    "tag": "Second collection",
+    "card": "sita-juwo-v2-cream",
+    "approvedColors": true,
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#e7dfca",
+        "image": "sita-juwo-v2-cream"
+      }
+    ],
+    "status": "catalogue",
+    "order": 2
+  },
+  {
+    "id": "faro-kono",
+    "name": "Faro Kono",
+    "meaning": "The rice field",
+    "category": "heritage",
+    "description": "A celebration of the rice fields and the women whose hard work sustains families and communities. Faro Kono honours everyday labour, perseverance and the beauty of our heritage.",
+    "tag": "Third collection",
+    "card": "faro-kono-v2-burgundy",
+    "approvedColors": true,
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#7c2438",
+        "image": "faro-kono-v2-burgundy"
+      },
+      {
+        "name": "Chocolate Brown",
+        "hex": "#54382a",
+        "image": "faro-kono-v2-chocolate"
+      }
+    ],
+    "status": "catalogue",
+    "order": 3
+  },
+  {
+    "id": "enaa",
+    "name": "ENaa",
+    "meaning": "Motherhood",
+    "category": "people",
+    "description": "A tribute to the love, courage and sacrifices of mothers. The mother-and-child artwork honours the women who carry us, shape us and give us our roots.",
+    "card": "enaa-black-card",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#161616",
+        "image": "enaa-black"
+      }
+    ],
+    "status": "catalogue",
+    "order": 4
+  },
+  {
+    "id": "ning-bara",
+    "name": "Ning Bara",
+    "meaning": "Honouring hard work",
+    "category": "heritage",
+    "description": "Ning Bara is a greeting that recognises the effort of hardworking people. This collection pays tribute to the farmer and the dignity of work that sustains generations.",
+    "card": "ning-cream",
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#e7dfca",
+        "image": "ning-cream"
+      },
+      {
+        "name": "Black",
+        "hex": "#171717",
+        "image": "ning-black"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#7c2438",
+        "image": "ning-burgundy"
+      },
+      {
+        "name": "Olive",
+        "hex": "#59643c",
+        "image": "ning-olive"
+      },
+      {
+        "name": "Chocolate",
+        "hex": "#54382a",
+        "image": "ning-brown"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d5b184",
+        "image": "ning-sand"
+      }
+    ],
+    "status": "catalogue",
+    "order": 5
+  },
+  {
+    "id": "tendato",
+    "name": "Tendato",
+    "meaning": "In the stream",
+    "category": "nature",
+    "description": "Inspired by the fishermen and waterways of Foni. Tendato honours the quiet strength of people whose lives and livelihoods are connected to the stream.",
+    "card": "tendato-card",
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#e7dfca",
+        "image": "tendato"
+      }
+    ],
+    "status": "catalogue",
+    "order": 6
+  },
+  {
+    "id": "foni-caps",
+    "name": "FONI Cap Collection",
+    "meaning": "Signature accessories",
+    "category": "accessories",
+    "kind": "cap",
+    "price": 1000,
+    "sizes": [
+      "Adjustable"
+    ],
+    "description": "The signature FONI cap features the embroidered FONI wordmark, palm-tree motif and side emblem. Choose from six colours.",
+    "card": "foni-cap-black",
+    "approvedColors": true,
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#161616",
+        "image": "foni-cap-black"
+      },
+      {
+        "name": "Chocolate Brown",
+        "hex": "#513329",
+        "image": "foni-cap-chocolate"
+      },
+      {
+        "name": "Olive Green",
+        "hex": "#404529",
+        "image": "foni-cap-olive"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f5ebd7",
+        "image": "foni-cap-cream"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d8c1a0",
+        "image": "foni-cap-beige"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#7c2438",
+        "image": "foni-cap-burgundy"
+      }
+    ],
+    "status": "catalogue",
+    "order": 7
+  },
+  {
+    "id": "panjack",
+    "name": "Panjack",
+    "meaning": "Hope",
+    "category": "people",
+    "card": "panjack",
+    "description": "A Jola expression of hope: it shall all be well.",
+    "status": "upcoming",
+    "order": 8
+  },
+  {
+    "id": "chosaan",
+    "name": "Chosaan",
+    "meaning": "Heritage",
+    "category": "heritage",
+    "card": "chosaan-v2-olive",
+    "description": "A tribute to heritage through the canoe and the stream.",
+    "status": "upcoming",
+    "order": 9
+  },
+  {
+    "id": "duto-koto",
+    "name": "Duto Koto",
+    "meaning": "Under the mango tree",
+    "category": "people",
+    "card": null,
+    "description": "Celebrating community, conversation and shade beneath the mango tree.",
+    "status": "upcoming",
+    "order": 10
+  },
+  {
+    "id": "kabandaak",
+    "name": "Kabandaak",
+    "meaning": "The climbing strap",
+    "category": "heritage",
+    "card": null,
+    "description": "Honouring the ingenuity and skill of palm-tree climbers.",
+    "status": "upcoming",
+    "order": 11
+  }
+]
